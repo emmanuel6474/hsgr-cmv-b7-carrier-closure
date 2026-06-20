@@ -24,7 +24,7 @@ The experimental runners are kept at the repository root because each file is a 
 
 `born_lock_claim_grade_ibm.py` runs the IBM Born-lock holonomy screen.
 
-`figures/make_figures.py` regenerates the paper figures from the ledger files in `data/`.
+
 
 ## Run
 
