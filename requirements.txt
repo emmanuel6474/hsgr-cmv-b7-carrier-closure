@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+qiskit
+qiskit-ibm-runtime
+qiskit-quantuminspire
+perceval-quandela

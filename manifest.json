@@ -1,0 +1,24 @@
+{
+  "name": "hsgr-cmv-b7-carrier-closure",
+  "scripts": [
+    "born_lock_claim_grade_ibm.py",
+    "local_null_causal_decompression_ibm.py",
+    "quandela_hom_history_distinguishability.py",
+    "photonic_wave_particle_decompression_chunk_A.py",
+    "photonic_wave_particle_decompression_chunk_B.py",
+    "one_click_qi_quandela.py",
+    "one_click_real_tuna9.py",
+    "one_shot_epitope_retrieval_tuna9.py",
+    "cmv_b7_tuna_block2048.py",
+    "cmv_b7_tuna_highcount.py"
+  ],
+  "figure_script": "figures/make_figures.py",
+  "data": "data/",
+  "tokens": [
+    "IBM_QUANTUM_TOKEN",
+    "QUANDELA_TOKEN",
+    "PERCEVAL_TOKEN",
+    "QUANTUM_INSPIRE_TOKEN",
+    "QI_TOKEN"
+  ]
+}
